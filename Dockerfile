@@ -8,6 +8,7 @@ RUN --mount=type=cache,target=/go/pkg/mod \
 
 COPY cmd ./cmd
 COPY internal ./internal
+COPY docs ./docs
 
 ARG TARGETOS=linux
 ARG TARGETARCH
